@@ -13,7 +13,7 @@ To run application simply run main.py
 ## Working principles
 We have distributed all operations on database through 4 managers
 
-![Managers](https://imgur.com/0Rndufc)
+![Managers](https://imgur.com/0Rndufc.png)
 
 User manager performs operations on users, group manager on groups
 and document manager on documents and copies, also it deals with
@@ -61,7 +61,7 @@ receive copy of document.
 
 history using LMS.
 ## Representation of classes
-![OOP representation](https://imgur.com/ufq0RS4)
+![OOP representation](https://imgur.com/ufq0RS4.png)
 Every document type is represented as separate class that inherits from
 common document class.
 ##Database
