@@ -75,5 +75,4 @@ If you have any issue with this application, please report about it using
 Github. Also, if you want to contact us, use email
 a.antonov@innopolis.ru .
 Relevant version of documentation available on github or google docs
-(https://docs.google.com/document/d/1CmiCC5MhD1s7IM_LnhWjaoEQ
-b3ODOV5LDWXsXAB5TcE/edit?usp=sharing )
+(https://docs.google.com/document/d/1CmiCC5MhD1s7IM_LnhWjaoEQb3ODOV5LDWXsXAB5TcE/edit?usp=sharing )
