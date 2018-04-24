@@ -8,7 +8,7 @@ To run application simply run main.py
 ## Working principles
 We have distributed all operations on the database through 4 managers
 
-![Managers](https://imgur.com/0Rndufc.png)
+![Managers](https://imgur.com/D2awidN.png)
 
 User manager performs operations on users, group manager on groups and document manager on documents and copies, also it deals with priority queue for documents and with outstanding requests. Booking manager (or booking system) performs such operations as check out
 document copy, return a copy, pay fine and renew. Also, this module allows the user to view check out history and check available copies of the certain document. Several important points about working principles of specific parts of the project are presented below.
@@ -38,15 +38,17 @@ document copy, return a copy, pay fine and renew. Also, this module allows the u
 
 history using LMS.
 ## Representation of classes
-![OOP representation](https://imgur.com/ufq0RS4.png)
+![OOP representation](https://imgur.com/4nLdyrI.png)
 Every document type is represented as a separate class that inherits from
 common document class.
 ## Database
 In this project, SQLite is used as a primary database. All data is
 represented in several data models.
+![Data models](https://imgur.com/mTNKkVF.png)
 Copies, users, groups, history and each document type (excluding base
 model) are represented in separate tables. The connection between tables is
 shown in the diagram below
+![Tables](https://imgur.com/h0l2Y3i.png)
 ## Final Notes
 If you have any issue with this application, please report about it using
 Github. Also, if you want to contact us, use email
